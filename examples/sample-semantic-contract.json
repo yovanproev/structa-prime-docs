@@ -1,0 +1,33 @@
+{
+  "context": {
+    "country": "USA",
+    "domain": "financial-products",
+    "vertical": "mortgage"
+  },
+  "contract": {
+    "provider": {
+      "type": "string",
+      "role": "provider"
+    },
+    "product": {
+      "type": "string",
+      "role": "product"
+    },
+    "loanAmount": {
+      "type": "number",
+      "role": "loan-amount"
+    },
+    "termMonths": {
+      "type": "number",
+      "role": "term"
+    },
+    "apr": {
+      "type": "number",
+      "role": "borrowing-cost"
+    },
+    "monthlyPayment": {
+      "type": "number",
+      "role": "payment-obligation"
+    }
+  }
+}

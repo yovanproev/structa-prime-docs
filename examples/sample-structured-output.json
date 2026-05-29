@@ -1,0 +1,42 @@
+{
+  "provider": {
+    "value": "Example Lender",
+    "x-meta": {
+      "role": "provider"
+    }
+  },
+  "product": {
+    "value": "30 Year Fixed",
+    "x-meta": {
+      "role": "product"
+    }
+  },
+  "loanAmount": {
+    "value": 250000,
+    "x-meta": {
+      "role": "loan-amount",
+      "unit": "USD"
+    }
+  },
+  "termMonths": {
+    "value": 360,
+    "x-meta": {
+      "role": "term",
+      "unit": "months"
+    }
+  },
+  "apr": {
+    "value": 6.5,
+    "x-meta": {
+      "role": "borrowing-cost",
+      "unit": "percentage"
+    }
+  },
+  "monthlyPayment": {
+    "value": 1580.17,
+    "x-meta": {
+      "role": "payment-obligation",
+      "unit": "USD"
+    }
+  }
+}
